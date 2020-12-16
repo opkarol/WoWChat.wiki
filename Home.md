@@ -1,1 +1,1 @@
-Welcome to the WoWChat wiki!
+# Welcome to the WoWChat wiki!
